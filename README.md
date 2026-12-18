@@ -12,8 +12,8 @@ Exploratory data analysis of about 97,600 temperature readings from IoT sensors 
 - **Daily pattern outside.** Temperatures rise sharply between 3 AM and 6 AM, peak around 6 AM, and then decline through the day.
 - **Inside and outside are only weakly related** (correlation about 0.40).
 
-![Average temperature by month](images/monthly_average.png)
-![Temperature by hour of day](images/hourly_average.png)
+![Average temperature by month](img/monthly_avg.png)
+![Temperature by hour of day](img/hourly_avg.png)
 
 ## What I Did
 - Cleaned the data (converted dates, removed a duplicate reading)
