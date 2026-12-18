@@ -28,5 +28,5 @@ Python, Pandas, NumPy, Seaborn, Matplotlib
 
 ## How to Run
 1. Download `IOT-temp.csv` from the Kaggle link above.
-2. Open `iot-temperature-analysis.ipynb` in Google Colab or Jupyter.
+2. Open `iot_temperature_analysis.ipynb` in Google Colab or Jupyter.
 3. Update the file path in the loading cell and run all cells.
